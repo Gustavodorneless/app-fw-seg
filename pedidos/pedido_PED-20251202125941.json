@@ -1,0 +1,35 @@
+{
+  "numero_pedido": "PED-20251202125941",
+  "data_pedido": "02/12/2025 12:59:41",
+  "cliente": {
+    "nome": "gus",
+    "email": "iilvlhglik",
+    "telefone": "519981231241",
+    "cpf": "2324325465664"
+  },
+  "loja_retirada": 1,
+  "data_retirada": "02/12/2025",
+  "hora_retirada": "15:15",
+  "observacoes": "",
+  "itens": [
+    {
+      "id_produto": 103,
+      "nome_produto": "Central de Alarme 8 Zonas",
+      "id_loja": 3,
+      "nome_loja": "Filial - Zona Oeste",
+      "quantidade": 3,
+      "preco": 429.6,
+      "subtotal": 1288.8
+    },
+    {
+      "id_produto": 104,
+      "nome_produto": "Fechadura Digital Biométrica",
+      "id_loja": 2,
+      "nome_loja": "Filial - Zona Sul",
+      "quantidade": 1,
+      "preco": 781.11,
+      "subtotal": 781.11
+    }
+  ],
+  "total": 2069.91
+}
